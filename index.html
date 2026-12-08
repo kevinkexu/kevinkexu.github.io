@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ke Xu</title><meta name="description" content="Ke Xu, PhD student at the University of Liverpool working on reinforcement learning for LLMs.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=JetBrains+Mono&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:#111827;font:15px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+.wrap{max-width:820px;margin:0 auto;padding:64px 24px 72px}
+a{color:#175CD3;text-decoration:none;background:linear-gradient(currentColor,currentColor) 0 100%/0 1px no-repeat;transition:background-size .2s}a:hover{background-size:100% 1px}
+header{display:flex;gap:44px;align-items:flex-start;justify-content:space-between}
+h1{font-size:30px;font-weight:600;letter-spacing:-.02em;margin:0 0 6px;line-height:1.2}
+.sub{color:#4B5563;margin:0}.links{margin:12px 0 20px;color:#D1D5DB}
+.photo{width:170px;height:170px;border-radius:50%;object-fit:cover;flex:none;background:#F3F4F6;box-shadow:0 0 0 1px rgba(0,0,0,.06)}
+p{margin:0 0 12px}
+h2{font-size:18px;font-weight:600;margin:52px 0 16px;letter-spacing:-.01em}
+.news{display:grid;grid-template-columns:88px 1fr;row-gap:6px}.news .d{font:13px/1.9 "JetBrains Mono",ui-monospace,monospace;color:#6B7280}
+.oral{color:#DC2626;font-weight:700;font-style:normal}
+.pub{display:grid;grid-template-columns:200px 1fr;gap:28px;margin-bottom:36px;align-items:start}
+.th{position:relative;width:200px;height:200px;overflow:hidden;background:#F6F5F1;cursor:pointer}
+.th img,.th video{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover}
+.th video{opacity:0;transition:opacity .2s}.th.on video{opacity:1}
+.t{font-size:16px;font-weight:600;line-height:1.4;margin:0 0 4px}.au{font-size:13.5px;color:#4B5563}.me{color:#111827}
+.ve{font-size:13.5px;margin:2px 0 8px;color:#6B7280}.ve i{color:#111827}.f{font-size:14.5px;color:#1F2937}
+footer{margin-top:56px;font-size:12.5px;color:#9CA3AF}
+@media(max-width:680px){header{flex-direction:column-reverse;gap:20px}.photo{width:120px;height:120px}.pub{grid-template-columns:1fr;gap:14px}.th{width:min(100%,320px);height:auto;aspect-ratio:1}}
+</style></head><body><div class="wrap">
+<header><div><h1>Ke Xu</h1>
+<div class="links"><a href="mailto:Ke.Xu@liverpool.ac.uk">Email</a> &nbsp;/&nbsp; <a href="https://scholar.google.com/citations?user=D-87qaQAAAAJ&hl=en">Google Scholar</a> &nbsp;/&nbsp; <a href="https://github.com/kevinkexu">GitHub</a></div>
+<p>I am a PhD student at the University of Liverpool, advised by <a href="https://mengfn.github.io/">Dr. Meng Fang</a>. My research focuses on post-training large language models with reinforcement learning, particularly the reward signals that drive it, such as verifiers, rubrics, and LLM judges, and on making RL training reliable and hard to game. I am also interested in multi-agent LLM systems.</p></div>
+<img class="photo" src="images/photo.jpg" alt="Ke Xu"></header>
+<h2>News</h2><div class="news"><span class="d">Nov 2026</span><span><b>ChemMA</b> accepted to <b>EACL 2027</b> Findings.</span><span class="d">Nov 2025</span><span><b>Geo-R</b> accepted to <b>AAAI 2026</b>.</span><span class="d">May 2025</span><span>Our paper on social bias attacks accepted to <b>ACL 2025</b> as an oral.</span></div>
+<h2>Publications</h2>
+<div class="pub"><div class="th"><img src="images/chemma.jpg" alt="ChemMA: Multi-Agent Chemical Reasoning with Tools"><video muted loop playsinline preload="auto"><source src="images/chemma.mp4" type="video/mp4"></video></div><div>
+<p class="t">ChemMA: Multi-Agent Chemical Reasoning with Tools</p><div class="au">Zheyu Huang, <b class="me">Ke Xu</b>, Ling Chen, Meng Fang</div>
+<div class="ve"><i>EACL 2027 Findings</i> &nbsp;·&nbsp; <a href="https://chem-ma.github.io">project page</a> · <span>paper (coming soon)</span></div>
+<p class="f">Agents that decide when the evidence is enough beat fixed top-k retrieval. With tool planning and a verifier that checks chemical validity, Llama-3.1-8B rises from 24.5% to 46.0% average accuracy, and Qwen-2.5-7B (50.4%) beats GPT-4o without tools (46.4%).</p></div></div>
+<div class="pub"><div class="th" title="Photo: Tomoki Nagahira, CC BY 3.0 (Wikimedia Commons). Imagery: Sentinel-2 cloudless 2016 by EOX IT Services GmbH, CC BY 4.0 (contains modified Copernicus Sentinel data 2016)."><img src="images/geo-r.jpg" alt="Vision-Language Reasoning for Geolocalization: A Reinforcement Learning Approach"><video muted loop playsinline preload="auto"><source src="images/geo-r.mp4" type="video/mp4"></video></div><div>
+<p class="t">Vision-Language Reasoning for Geolocalization: A Reinforcement Learning Approach</p><div class="au">Biao Wu, Meng Fang, Ling Chen, <b class="me">Ke Xu</b>, Tao Cheng, Jun Wang</div>
+<div class="ve"><i>AAAI 2026</i> &nbsp;·&nbsp; <a href="https://arxiv.org/abs/2601.00388">paper</a> · <a href="https://github.com/aialt/geo-r">code</a></div>
+<p class="f">GPS labels alone can supervise reasoning. We turn coordinates into rule-based country, region and city chains, then train a VLM with RL on a Haversine-distance reward. Without retrieval, it reaches 18.1% accuracy within 1 km on IM2GPS3K, above GeoCLIP (14.1%).</p></div></div>
+<div class="pub"><div class="th"><img src="images/bias-attacks.jpg" alt="Understanding Large Language Model Vulnerabilities to Social Bias Attacks"><video muted loop playsinline preload="auto"><source src="images/bias-attacks.mp4" type="video/mp4"></video></div><div>
+<p class="t">Understanding Large Language Model Vulnerabilities to Social Bias Attacks</p><div class="au">Jiaxu Zhao, Meng Fang, Fanghua Ye, <b class="me">Ke Xu</b>, Qin Zhang, Joey Tianyi Zhou, Mykola Pechenizkiy</div>
+<div class="ve"><b class="oral">ACL 2025 (Oral)</b> &nbsp;·&nbsp; <a href="https://aclanthology.org/2025.acl-long.862/">paper</a></div>
+<p class="f">Simple prompt attacks unlock social bias. Averaged over 10 LLMs, learned attack prompts raise the share of biased answers from 30% to 44%, with gender bias the most vulnerable. Base models and larger models are more susceptible, and attacks partly transfer across bias types.</p></div></div>
+<footer>Last updated: December 2026</footer>
+</div><script>
+document.querySelectorAll('.pub').forEach(function(r){var th=r.querySelector('.th');if(!th)return;var v=th.querySelector('video');if(!v)return;
+function on(){th.classList.add('on');v.currentTime=0;var p=v.play();if(p)p.catch(function(){});}
+function off(){th.classList.remove('on');v.pause();}
+if(matchMedia('(hover:hover)').matches){r.addEventListener('mouseenter',on);r.addEventListener('mouseleave',off);}
+else{th.addEventListener('click',function(){th.classList.contains('on')?off():on();});}});
+</script></body></html>
