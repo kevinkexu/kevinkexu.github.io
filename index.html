@@ -15,6 +15,7 @@ h1{font-size:30px;font-weight:600;letter-spacing:-.02em;margin:0 0 6px;line-heig
 p{margin:0 0 12px}
 h2{font-size:18px;font-weight:600;margin:52px 0 16px;letter-spacing:-.01em}
 .news{display:grid;grid-template-columns:88px 1fr;row-gap:6px}.news .d{font:13px/1.9 "JetBrains Mono",ui-monospace,monospace;color:#6B7280}
+.ve i.sys{color:#475569}
 .oral{color:#DC2626;font-weight:700;font-style:normal}
 .pub{display:grid;grid-template-columns:200px 1fr;gap:28px;margin-bottom:36px;align-items:start}
 .th{position:relative;width:200px;height:200px;overflow:hidden;background:#F6F5F1;cursor:pointer}
@@ -43,6 +44,11 @@ footer{margin-top:56px;font-size:12.5px;color:#9CA3AF}
 <p class="t">Understanding Large Language Model Vulnerabilities to Social Bias Attacks</p><div class="au">Jiaxu Zhao, Meng Fang, Fanghua Ye, <b class="me">Ke Xu</b>, Qin Zhang, Joey Tianyi Zhou, Mykola Pechenizkiy</div>
 <div class="ve"><b class="oral">ACL 2025 (Oral)</b> &nbsp;·&nbsp; <a href="https://aclanthology.org/2025.acl-long.862/">paper</a></div>
 <p class="f">Simple prompt attacks unlock social bias. Averaged over 10 LLMs, learned attack prompts raise the share of biased answers from 30% to 44%, with gender bias the most vulnerable. Base models and larger models are more susceptible, and attacks partly transfer across bias types.</p></div></div>
+<h2>Projects</h2>
+<div class="pub"><div class="th"><img src="images/rebuttal-dojo.jpg" alt="Rebuttal Dojo: Precedent-Grounded Rebuttal Verification"><video muted loop playsinline preload="auto"><source src="images/rebuttal-dojo.mp4" type="video/mp4"></video></div><div>
+<p class="t">Rebuttal Dojo: Precedent-Grounded Rebuttal Verification</p><div class="au"><b class="me">Ke Xu</b>, Yuxuan Huang, Meng Fang</div>
+<div class="ve"><i class="sys">Open-source system</i> &nbsp;·&nbsp; <a href="https://kevinkexu.github.io/rebuttal-dojo/">project page</a> · <a href="https://xxxxxxk-rebuttal-dojo.hf.space">live demo</a> · <a href="https://github.com/kevinkexu/rebuttal-dojo">code</a> · <a href="https://huggingface.co/datasets/xxxxxxk/rebuttal-dojo">dataset</a></div>
+<p class="f">Extracts atomic concerns from a peer review, retrieves how accepted authors answered matching concerns across 365,776 OpenReview records (24,287 papers), verifies a draft concern by concern, and runs multi-agent review simulation. It never writes the reply for you.</p></div></div>
 <footer>Last updated: December 2026</footer>
 </div><script>
 document.querySelectorAll('.pub').forEach(function(r){var th=r.querySelector('.th');if(!th)return;var v=th.querySelector('video');if(!v)return;
